@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run install:all:*)",
+      "Bash(npm audit:*)",
+      "Bash(test:*)",
+      "Bash(npm run dev:*)"
+    ]
+  }
+}
